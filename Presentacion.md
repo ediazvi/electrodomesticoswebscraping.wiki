@@ -5,7 +5,3 @@ Este proyecto corresponde al ejercicio de la practica de las asignatura Tipolog√
 
 # Componentes del equipo 
 Este proyecto ha sido realizado conjuntamente por Angel Bustamante y Eduardo Diaz.
-
-# Ficheros
-* PRAC1_AngelEduardo_UserAgent.py: script python para ejecutar el proceso de scraping.
-* webscraping.csv: fichero datos creado por el script
