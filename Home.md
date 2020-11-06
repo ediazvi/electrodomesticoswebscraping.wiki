@@ -5,3 +5,9 @@ Este proyecto corresponde al ejercicio de la practica de las asignatura Tipolog�
 
 ## Componentes del equipo 
 Este proyecto ha sido realizado conjuntamente por Angel Bustamante y Eduardo Diaz.
+
+## Estructura Wiki.
+
+* Dataset: Descripción y explicación del dataset conseguido 
+* Ficheros: Informacion de los ficheros
+* Experiencia: Comentario y reflexion del proceso y dificultadas encontradas en esta practica.
