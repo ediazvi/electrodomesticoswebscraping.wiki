@@ -14,4 +14,5 @@ Al continuar con el desarrollo del script y "raspar" los productos, los patrones
 ## Reflexión, conclusión
 
 Para la realización de la práctica no solo ha sido necesario comprender el concepto de web scraping sino aprender las técnicas para evitar los bloqueos por parte del sitio o servidor. Ha resultado muy interesante indagar e investigar las razones por las cuales la página objetivo nos bloqueó desde los primeros pasos del desarrollo del script.
-También ha sido necesario hacer transformaciones de los datos capturados para poder insertarlos en el dataset. Hemos creado un DataFrame y hemos descargado el dataset como garantía de que si alguien lo hace desde el repositorio no tendrá problemas.
+También ha sido necesario hacer transformaciones de los datos capturados para poder insertarlos en el dataset. Hemos indagado en el tema de las licencias y la plataforma Zenodo.
+Todo esto nos ha permitido visualizar de una forma global el proceso de captura de datos.
