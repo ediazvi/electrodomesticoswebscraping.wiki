@@ -1,6 +1,6 @@
 ## Desarrollo
 
-En un primer momento consensuamos el tipo de dataset que formaríamos y el web objetivo del que recolectar datos necesarios. Una vez elegido estudiamos los archivos robots.txt y sitemap_index.xml e iniciamos un análisis manual de las webs de los productos. Identificamos en el código de donde extraer los datos que nos interesaban y empezamos a recorrer las webs (nos surgió el problema de los bloqueos que explicamos más abajo) analizándolas con la biblioteca Beautiful Soup extrayendo los datos y tratándolos para insertarlos en un archivo csv que forma nuestro dataset.
+En un primer momento consensuamos el tipo de dataset que formaríamos y el web objetivo del que recolectar datos necesarios. Una vez elegido estudiamos los archivos robots.txt y sitemap_index.xml e iniciamos un análisis manual de las webs de los productos. Identificamos en el código de donde extraer los datos que nos interesaban y empezamos a recorrer las webs (nos surgió el problema de los bloqueos que explicamos más abajo) analizándolas con la biblioteca Beautiful Soup extrayendo los datos y tratándolos para insertarlos en un archivo csv que forma nuestro dataset. Posteriormente volcamos este csv con el doble propósito de comprobar que está bien formado y realizar un pequeño análisis descriptivo. Finalmente subimos el dataset a la plataforma Zenodo que nos facilitó el DOI.
 
 
 
